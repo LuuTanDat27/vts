@@ -1,0 +1,1369 @@
+<!DOCTYPE html>
+<html lang="vi" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RUTVITRASAU.COM - Dịch Vụ Rút Tiền Ví Trả Sau 24/7 Uy Tín & Nhanh Chóng</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        brandBlue: '#1a4b84',
+                        brandDark: '#243342',
+                        brandGold: '#f59e0b',
+                        momoPink: '#a50064',
+                        momoLight: '#d82d8b',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Custom Animations & Utilities */
+        @keyframes marquee {
+            0% { transform: translateX(100%); }
+            100% { transform: translateX(-100%); }
+        }
+        .animate-marquee {
+            display: inline-block;
+            white-space: nowrap;
+            animation: marquee 22s linear infinite;
+        }
+        .animate-marquee:hover {
+            animation-play-state: paused;
+        }
+        @keyframes floatSlow {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-8px); }
+        }
+        .animate-float {
+            animation: floatSlow 3.5s ease-in-out infinite;
+        }
+        .animate-float-delayed {
+            animation: floatSlow 4s ease-in-out 1.5s infinite;
+        }
+        @keyframes pulseRing {
+            0% { transform: scale(0.85); opacity: 0.8; }
+            100% { transform: scale(1.4); opacity: 0; }
+        }
+        .pulse-ring::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            border-radius: 9999px;
+            background-color: inherit;
+            animation: pulseRing 1.8s cubic-bezier(0.24, 0, 0.38, 1) infinite;
+            z-index: -1;
+        }
+    </style>
+</head>
+<body class="font-sans text-gray-800 bg-white antialiased overflow-x-hidden">
+
+    <!-- 1. TOP BAR & HEADER -->
+    <header class="sticky top-0 z-40 bg-white shadow-sm">
+        <!-- Top Bar -->
+        <div class="bg-[#1b4f8c] text-white text-xs py-1.5 px-4 text-center font-medium tracking-wide">
+            <div class="max-w-7xl mx-auto flex flex-col sm:flex-row justify-center items-center gap-1 sm:gap-4">
+                <span><i class="fa-solid fa-bolt text-yellow-300 mr-1"></i> RÚT ONLINE 24/7 &nbsp;|&nbsp; RÚT TRỰC TIẾP 10:00 - 17:00</span>
+                <span class="hidden md:inline text-blue-200">|</span>
+                <span class="hidden md:inline text-yellow-200">Hỗ trợ giải ngân nhanh chỉ sau 3 phút</span>
+            </div>
+        </div>
+
+        <!-- Main Header -->
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3">
+            <div class="flex items-center justify-between gap-4">
+                <!-- Brand Logo -->
+                <a href="#" class="flex items-center gap-3 group">
+                    <div class="w-11 h-11 rounded-xl bg-gradient-to-br from-[#1b4f8c] to-[#2b72c4] flex items-center justify-center text-white shadow-md group-hover:scale-105 transition-transform">
+                        <i class="fa-solid fa-wallet text-xl"></i>
+                    </div>
+                    <div>
+                        <div class="text-xl sm:text-2xl font-black tracking-tight text-[#1b4f8c] leading-none">
+                            RUTVITRASAU<span class="text-amber-500">.COM</span>
+                        </div>
+                        <p class="text-[11px] text-gray-500 font-medium mt-0.5">Giải pháp tài chính ví trả sau 24/7</p>
+                    </div>
+                </a>
+
+                <!-- Contact Info (Desktop) -->
+                <div class="hidden lg:flex items-center gap-6 text-xs text-gray-600">
+                    <div class="flex items-center gap-2">
+                        <div class="w-8 h-8 rounded-full bg-blue-50 text-[#1b4f8c] flex items-center justify-center">
+                            <i class="fa-regular fa-clock"></i>
+                        </div>
+                        <div>
+                            <span class="block text-gray-400 text-[11px]">Thời gian làm việc</span>
+                            <strong class="text-gray-800 font-semibold">Trực tiếp 10:00 - 17:00 | Online 24/7</strong>
+                        </div>
+                    </div>
+
+                    <div class="h-6 w-px bg-gray-200"></div>
+
+                    <a href="tel:0879301030" class="flex items-center gap-2 hover:text-[#1b4f8c] transition">
+                        <div class="w-8 h-8 rounded-full bg-amber-50 text-amber-600 flex items-center justify-center">
+                            <i class="fa-solid fa-phone-volume"></i>
+                        </div>
+                        <div>
+                            <span class="block text-gray-400 text-[11px]">Hotline hỗ trợ 24/7</span>
+                            <strong class="text-gray-900 font-bold text-sm">0879.30.10.30</strong>
+                        </div>
+                    </a>
+
+                    <!-- Search Button -->
+                    <button id="searchToggleBtn" aria-label="Tìm kiếm" class="w-9 h-9 rounded-lg bg-[#1b4f8c] hover:bg-[#143b69] text-white flex items-center justify-center transition shadow-sm">
+                        <i class="fa-solid fa-magnifying-glass text-sm"></i>
+                    </button>
+                </div>
+
+                <!-- Mobile Menu & Quick Action -->
+                <div class="flex items-center gap-2 lg:hidden">
+                    <a href="#dang-ky-rut-vi" class="bg-amber-500 hover:bg-amber-600 text-white text-xs font-bold px-3 py-2 rounded-lg shadow-sm">
+                        Rút Ngay
+                    </a>
+                    <button id="mobileMenuBtn" aria-label="Mở menu" class="p-2.5 rounded-lg border border-gray-200 text-gray-700 hover:bg-gray-50">
+                        <i class="fa-solid fa-bars text-lg"></i>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Search Bar Dropdown (Hidden by default) -->
+            <div id="searchBarBox" class="hidden mt-3 pt-3 border-t border-gray-100">
+                <div class="relative max-w-xl mx-auto">
+                    <input type="text" id="quickSearchInput" placeholder="Tìm kiếm loại ví (MoMo, Kredivo, ZaloPay, Home PayLater...)" class="w-full pl-4 pr-10 py-2 text-sm border border-gray-300 rounded-xl focus:outline-none focus:border-[#1b4f8c]">
+                    <i class="fa-solid fa-magnifying-glass absolute right-3.5 top-2.5 text-gray-400"></i>
+                </div>
+            </div>
+        </div>
+
+        <!-- Navigation & Marquee Bar -->
+        <nav class="bg-gray-50 border-t border-b border-gray-200/80">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between h-11">
+                <!-- Desktop Nav Links -->
+                <ul class="hidden md:flex items-center gap-6 text-xs font-bold uppercase tracking-wider text-gray-700">
+                    <li><a href="#" class="text-[#1b4f8c] border-b-2 border-[#1b4f8c] py-3">Trang chủ</a></li>
+                    <li><a href="#ve-chung-toi" class="hover:text-[#1b4f8c] py-3 transition">Giới thiệu</a></li>
+                    <li><a href="#dich-vu" class="hover:text-[#1b4f8c] py-3 transition">Dịch vụ</a></li>
+                    <li><a href="#quy-trinh" class="hover:text-[#1b4f8c] py-3 transition">Hướng dẫn hữu ích</a></li>
+                    <li><a href="#dang-ky-rut-vi" class="hover:text-[#1b4f8c] py-3 transition">Đăng ký rút ví</a></li>
+                </ul>
+
+                <!-- Warning Marquee -->
+                <div class="flex-1 md:max-w-md lg:max-w-lg overflow-hidden bg-amber-50/90 border border-amber-200/70 rounded-full px-3 py-1 ml-0 md:ml-4 flex items-center gap-2">
+                    <span class="bg-red-600 text-white text-[10px] font-bold px-2 py-0.5 rounded-full shrink-0 uppercase">Lưu ý</span>
+                    <div class="overflow-hidden w-full text-xs text-amber-900 font-medium">
+                        <div class="animate-marquee">
+                            CẢNH BÁO MẠO DANH RUTVITRASAU.COM — Quý khách chỉ liên hệ duy nhất qua Hotline/Zalo chính thức: 0879.30.10.30 để đảm bảo an toàn tuyệt đối!
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Mobile Dropdown Nav -->
+            <div id="mobileNavMenu" class="hidden md:hidden bg-white border-t border-gray-100 px-4 py-3 space-y-2 text-sm font-semibold text-gray-700">
+                <a href="#" class="block py-2 px-3 rounded-lg bg-blue-50 text-[#1b4f8c]">Trang chủ</a>
+                <a href="#dich-vu" class="block py-2 px-3 rounded-lg hover:bg-gray-50">Dịch vụ rút ví</a>
+                <a href="#quy-trinh" class="block py-2 px-3 rounded-lg hover:bg-gray-50">Quy trình an toàn</a>
+                <a href="#ve-chung-toi" class="block py-2 px-3 rounded-lg hover:bg-gray-50">Về chúng tôi</a>
+                <a href="#hoi-dap" class="block py-2 px-3 rounded-lg hover:bg-gray-50">Câu hỏi phổ biến</a>
+                <a href="#dang-ky-rut-vi" class="block py-2 px-3 rounded-lg bg-amber-500 text-white text-center">Điền Form Rút Ví Ngay</a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- 2. HERO BANNER SLIDER (TỰ ĐỘNG TRƯỢT NHIỀU BANNER) -->
+    <section id="heroSlider" class="relative w-full overflow-hidden select-none group">
+        <!-- Slides Container -->
+        <div id="slidesTrack" class="flex transition-transform duration-700 ease-out">
+            
+            <!-- SLIDE 1: Giống ảnh mẫu (Nền vàng cam rực rỡ + Mascot + Danh sách ví) -->
+            <div class="w-full shrink-0 relative bg-gradient-to-r from-[#f7b500] via-[#ffcc33] to-[#f59e0b] overflow-hidden">
+                <!-- Decorative Coins & Glow -->
+                <div class="absolute inset-0 opacity-20 pointer-events-none" style="background-image: radial-gradient(#ffffff 2px, transparent 2px); background-size: 28px 28px;"></div>
+                <div class="absolute -top-16 -left-16 w-64 h-64 bg-yellow-200 rounded-full blur-3xl opacity-50"></div>
+                <div class="absolute -bottom-20 right-10 w-80 h-80 bg-orange-500 rounded-full blur-3xl opacity-30"></div>
+
+                <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-12 lg:py-14 relative z-10">
+                    <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
+                        <!-- Left Mascot Graphic (Inline SVG Illustration) -->
+                        <div class="lg:col-span-4 flex justify-center">
+                            <div class="relative w-52 h-52 sm:w-64 sm:h-64 flex items-center justify-center animate-float">
+                                <div class="absolute inset-2 bg-white/30 backdrop-blur-sm rounded-full border-4 border-white/60 shadow-xl"></div>
+                                <!-- Cute Tiger Mascot SVG -->
+                                <svg viewBox="0 0 220 220" class="w-48 h-48 sm:w-60 sm:h-60 relative z-10 drop-shadow-xl">
+                                    <!-- Ears -->
+                                    <circle cx="58" cy="52" r="22" fill="#f97316" stroke="#7c2d12" stroke-width="4"/>
+                                    <circle cx="58" cy="52" r="11" fill="#fed7aa"/>
+                                    <circle cx="162" cy="52" r="22" fill="#f97316" stroke="#7c2d12" stroke-width="4"/>
+                                    <circle cx="162" cy="52" r="11" fill="#fed7aa"/>
+                                    <!-- Head -->
+                                    <ellipse cx="110" cy="105" rx="68" ry="60" fill="#fb923c" stroke="#7c2d12" stroke-width="4"/>
+                                    <!-- Tiger Stripes -->
+                                    <path d="M98 47 L110 64 L122 47" fill="none" stroke="#7c2d12" stroke-width="5" stroke-linecap="round"/>
+                                    <path d="M46 95 L64 100 L48 110" fill="none" stroke="#7c2d12" stroke-width="4" stroke-linecap="round"/>
+                                    <path d="M174 95 L156 100 L172 110" fill="none" stroke="#7c2d12" stroke-width="4" stroke-linecap="round"/>
+                                    <!-- Cheeks & Muzzle -->
+                                    <ellipse cx="110" cy="125" rx="42" ry="30" fill="#fff7ed"/>
+                                    <!-- Eyes -->
+                                    <circle cx="84" cy="96" r="10" fill="#1e293b"/>
+                                    <circle cx="87" cy="93" r="3.5" fill="#ffffff"/>
+                                    <circle cx="136" cy="96" r="10" fill="#1e293b"/>
+                                    <circle cx="139" cy="93" r="3.5" fill="#ffffff"/>
+                                    <!-- Nose & Smile -->
+                                    <polygon points="103,112 117,112 110,121" fill="#ec4899"/>
+                                    <path d="M94 128 Q110 144 126 128" fill="none" stroke="#7c2d12" stroke-width="4" stroke-linecap="round"/>
+                                    <!-- Gold Coin Badge Held -->
+                                    <circle cx="168" cy="158" r="26" fill="#facc15" stroke="#ca8a04" stroke-width="4"/>
+                                    <text x="168" y="166" text-anchor="middle" font-size="24" font-weight="900" fill="#854d0e">₫</text>
+                                    <!-- Blue Shirt Banner -->
+                                    <rect x="65" y="162" width="90" height="36" rx="14" fill="#1b4f8c" stroke="#ffffff" stroke-width="3"/>
+                                    <text x="110" y="184" text-anchor="middle" font-size="11" font-weight="800" fill="#ffffff">RUTVITRASAU</text>
+                                </svg>
+                            </div>
+                        </div>
+
+                        <!-- Right Title & Wallet Logos Grid -->
+                        <div class="lg:col-span-8 text-center lg:text-left">
+                            <div class="inline-flex items-center gap-2 bg-white/90 text-[#1b4f8c] text-xs font-extrabold px-3.5 py-1 rounded-full shadow-sm mb-3">
+                                <i class="fa-solid fa-shield-check text-emerald-600"></i> HỆ THỐNG GIẢI NGÂN TỰ ĐỘNG 24/7
+                            </div>
+                            <h1 class="text-3xl sm:text-5xl lg:text-[54px] font-black text-white tracking-tight leading-tight drop-shadow-[0_3px_4px_rgba(146,64,14,0.65)]">
+                                rutvitrasau.com
+                            </h1>
+                            <p class="text-2xl sm:text-4xl font-extrabold text-amber-950 mt-1 mb-5 drop-shadow-sm">
+                                Check Nhanh Bank Lẹ
+                            </p>
+
+                            <!-- Supported Wallets Card Box (Giống khung trắng chứa logo trong ảnh) -->
+                            <div class="bg-white/95 backdrop-blur-md rounded-2xl p-4 sm:p-5 shadow-xl border border-white max-w-2xl mx-auto lg:mx-0">
+                                <div class="grid grid-cols-3 sm:grid-cols-5 gap-2.5 sm:gap-3 items-center text-center">
+                                    <!-- MoMo -->
+                                    <button onclick="selectWalletAndScroll('Ví Trả Sau MoMo')" class="group/item p-2 rounded-xl border border-pink-100 bg-pink-50/60 hover:bg-pink-100 transition flex flex-col items-center justify-center">
+                                        <span class="bg-[#a50064] text-white font-black text-xs px-2.5 py-1 rounded-lg tracking-tight">momo</span>
+                                        <span class="text-[10px] font-semibold text-gray-600 mt-1">Ví Trả Sau</span>
+                                    </button>
+                                    <!-- Home PayLater -->
+                                    <button onclick="selectWalletAndScroll('Home PayLater')" class="p-2 rounded-xl border border-emerald-100 bg-emerald-50/60 hover:bg-emerald-100 transition flex flex-col items-center justify-center">
+                                        <span class="text-emerald-700 font-black text-xs leading-tight">HOME<br><span class="text-[10px] font-bold text-emerald-600">PayLater</span></span>
+                                    </button>
+                                    <!-- Muadee -->
+                                    <button onclick="selectWalletAndScroll('Muadee by HDBank')" class="p-2 rounded-xl border border-blue-100 bg-blue-50/60 hover:bg-blue-100 transition flex flex-col items-center justify-center">
+                                        <span class="text-blue-700 font-extrabold text-xs">muadee</span>
+                                        <span class="text-[9px] text-gray-500">HDBank</span>
+                                    </button>
+                                    <!-- ZaloPay -->
+                                    <button onclick="selectWalletAndScroll('Ví Trả Sau ZaloPay')" class="p-2 rounded-xl border border-sky-100 bg-sky-50/60 hover:bg-sky-100 transition flex flex-col items-center justify-center">
+                                        <span class="text-sky-600 font-black text-xs">Zalo<span class="text-emerald-500">Pay</span></span>
+                                        <span class="text-[9px] text-gray-500">Tài khoản trả sau</span>
+                                    </button>
+                                    <!-- ShopeePay -->
+                                    <button onclick="selectWalletAndScroll('SPayLater (ShopeePay)')" class="p-2 rounded-xl border border-orange-100 bg-orange-50/60 hover:bg-orange-100 transition flex flex-col items-center justify-center">
+                                        <span class="text-orange-600 font-black text-xs"><i class="fa-solid fa-bag-shopping mr-0.5"></i>SPayLater</span>
+                                        <span class="text-[9px] text-gray-500">Shopee</span>
+                                    </button>
+                                    <!-- TNEX -->
+                                    <button onclick="selectWalletAndScroll('Ví Trả Sau TNEX')" class="p-2 rounded-xl border border-cyan-100 bg-cyan-50/60 hover:bg-cyan-100 transition flex flex-col items-center justify-center">
+                                        <span class="text-cyan-700 font-black text-xs">TNEX</span>
+                                        <span class="text-[9px] text-gray-500">Ngân hàng số</span>
+                                    </button>
+                                    <!-- Kredivo -->
+                                    <button onclick="selectWalletAndScroll('Kredivo Việt Nam')" class="p-2 rounded-xl border border-indigo-100 bg-indigo-50/60 hover:bg-indigo-100 transition flex flex-col items-center justify-center">
+                                        <span class="text-indigo-700 font-black text-xs">Kredivo</span>
+                                        <span class="text-[9px] text-gray-500">Mua trước trả sau</span>
+                                    </button>
+                                    <!-- Viettel Money -->
+                                    <button onclick="selectWalletAndScroll('Viettel Money (PayLater)')" class="p-2 rounded-xl border border-red-100 bg-red-50/60 hover:bg-red-100 transition flex flex-col items-center justify-center">
+                                        <span class="text-red-600 font-black text-xs">viettel <span class="text-gray-800">money</span></span>
+                                        <span class="text-[9px] text-gray-500">PayLater</span>
+                                    </button>
+                                    <!-- VISA / Master -->
+                                    <button onclick="selectWalletAndScroll('Thẻ Tín Dụng VISA / Mastercard')" class="p-2 rounded-xl border border-slate-200 bg-slate-50 hover:bg-slate-100 transition flex flex-col items-center justify-center">
+                                        <span class="text-blue-900 font-black text-xs italic">VISA <span class="text-amber-600 not-italic">/ MC</span></span>
+                                        <span class="text-[9px] text-gray-500">Thẻ tín dụng</span>
+                                    </button>
+                                    <!-- HD SAISON -->
+                                    <button onclick="selectWalletAndScroll('HD SAISON')" class="p-2 rounded-xl border border-rose-100 bg-rose-50/60 hover:bg-rose-100 transition flex flex-col items-center justify-center">
+                                        <span class="text-rose-700 font-black text-[11px]">HD SAISON</span>
+                                        <span class="text-[9px] text-gray-500">Tài chính tiêu dùng</span>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- SLIDE 2: Nền xanh dương đậm hiện đại - Phí siêu ưu đãi -->
+            <div class="w-full shrink-0 relative bg-gradient-to-r from-[#0f2c59] via-[#1b4f8c] to-[#2563eb] text-white overflow-hidden">
+                <div class="absolute right-0 top-0 w-96 h-96 bg-cyan-400/20 rounded-full blur-3xl"></div>
+                <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-14 lg:py-16 relative z-10">
+                    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                        <div class="lg:col-span-7 text-center lg:text-left">
+                            <span class="inline-block bg-amber-400 text-slate-900 text-xs font-black px-3.5 py-1 rounded-full uppercase tracking-wider mb-4">
+                                Ưu đãi khách hàng mới
+                            </span>
+                            <h2 class="text-3xl sm:text-5xl font-black leading-tight">
+                                Rút Tiền Ví Trả Sau 24/7 <br>
+                                <span class="text-amber-300">Phí Siêu Ưu Đãi Từ 1.5%</span>
+                            </h2>
+                            <p class="text-blue-100 text-base sm:text-lg mt-4 max-w-xl mx-auto lg:mx-0">
+                                Hỗ trợ rút 100% hạn mức ví MoMo, ZaloPay, Kredivo, Home PayLater... Nhận tiền chuyển khoản ngân hàng ngay sau 03 phút.
+                            </p>
+                            <div class="mt-6 flex flex-wrap justify-center lg:justify-start gap-3">
+                                <a href="#dang-ky-rut-vi" class="bg-amber-400 hover:bg-amber-300 text-slate-900 font-extrabold px-6 py-3.5 rounded-xl shadow-lg transition transform hover:-translate-y-0.5">
+                                    <i class="fa-solid fa-paper-plane mr-2"></i> Đăng Ký Rút Ngay
+                                </a>
+                                <a href="tel:0879301030" class="bg-white/15 hover:bg-white/25 border border-white/30 text-white font-bold px-6 py-3.5 rounded-xl backdrop-blur-sm transition">
+                                    <i class="fa-solid fa-phone mr-2"></i> 0879.30.10.30
+                                </a>
+                            </div>
+                        </div>
+                        <div class="lg:col-span-5 flex justify-center">
+                            <div class="bg-white/10 backdrop-blur-md border border-white/20 rounded-3xl p-6 w-full max-w-sm shadow-2xl">
+                                <div class="flex items-center justify-between border-b border-white/15 pb-4 mb-4">
+                                    <div>
+                                        <p class="text-xs text-blue-200">Tốc độ giải ngân</p>
+                                        <p class="text-2xl font-black text-amber-300">03 PHÚT</p>
+                                    </div>
+                                    <div class="w-12 h-12 rounded-2xl bg-amber-400/20 text-amber-300 flex items-center justify-center text-2xl">
+                                        <i class="fa-solid fa-bolt"></i>
+                                    </div>
+                                </div>
+                                <ul class="space-y-3 text-sm text-blue-50">
+                                    <li class="flex items-center gap-2.5"><i class="fa-solid fa-circle-check text-emerald-400"></i> Không giữ giấy tờ, không giữ tài khoản</li>
+                                    <li class="flex items-center gap-2.5"><i class="fa-solid fa-circle-check text-emerald-400"></i> Hỗ trợ toàn quốc Online 24/7</li>
+                                    <li class="flex items-center gap-2.5"><i class="fa-solid fa-circle-check text-emerald-400"></i> Hạn mức linh hoạt từ 500K - 50 Triệu</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- SLIDE 3: Nền gradient hồng tím (Tông MoMo / ZaloPay) -->
+            <div class="w-full shrink-0 relative bg-gradient-to-r from-[#700043] via-[#a50064] to-[#d82d8b] text-white overflow-hidden">
+                <div class="absolute -left-12 -bottom-16 w-80 h-80 bg-pink-300/20 rounded-full blur-3xl"></div>
+                <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-14 lg:py-16 relative z-10">
+                    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                        <div class="lg:col-span-7 text-center lg:text-left">
+                            <span class="inline-block bg-white/20 backdrop-blur-sm text-white text-xs font-bold px-3.5 py-1 rounded-full uppercase tracking-wider mb-4">
+                                Cam kết bảo mật 100%
+                            </span>
+                            <h2 class="text-3xl sm:text-5xl font-black leading-tight">
+                                Hỗ Trợ Đa Dạng Hạn Mức <br>
+                                <span class="text-yellow-300">Bảo Mật Tuyệt Đối 100%</span>
+                            </h2>
+                            <p class="text-pink-100 text-base sm:text-lg mt-4 max-w-xl mx-auto lg:mx-0">
+                                Quy trình giao dịch minh bạch, không yêu cầu mật khẩu hay mã OTP đăng nhập ví. Tư vấn tận tâm 1-1 qua Zalo.
+                            </p>
+                            <div class="mt-6 flex flex-wrap justify-center lg:justify-start gap-3">
+                                <a href="#dang-ky-rut-vi" class="bg-white text-[#a50064] hover:bg-pink-50 font-extrabold px-6 py-3.5 rounded-xl shadow-lg transition">
+                                    Nhận Tư Vấn Miễn Phí
+                                </a>
+                                <button onclick="openFeeModal()" class="bg-pink-950/40 hover:bg-pink-950/60 border border-pink-300/40 text-white font-bold px-6 py-3.5 rounded-xl transition">
+                                    Xem Bảng Phí Rút
+                                </button>
+                            </div>
+                        </div>
+                        <div class="lg:col-span-5 flex justify-center">
+                            <div class="grid grid-cols-2 gap-3 w-full max-w-sm">
+                                <div class="bg-white/15 backdrop-blur-md p-4 rounded-2xl border border-white/20 text-center">
+                                    <i class="fa-solid fa-user-shield text-3xl text-yellow-300 mb-2"></i>
+                                    <p class="font-bold text-sm">An Toàn Ví</p>
+                                    <p class="text-xs text-pink-100 mt-1">Không khóa tài khoản</p>
+                                </div>
+                                <div class="bg-white/15 backdrop-blur-md p-4 rounded-2xl border border-white/20 text-center">
+                                    <i class="fa-solid fa-headset text-3xl text-yellow-300 mb-2"></i>
+                                    <p class="font-bold text-sm">Hỗ Trợ 24/7</p>
+                                    <p class="text-xs text-pink-100 mt-1">Kể cả Lễ & Tết</p>
+                                </div>
+                                <div class="bg-white/15 backdrop-blur-md p-4 rounded-2xl border border-white/20 text-center">
+                                    <i class="fa-solid fa-money-bill-transfer text-3xl text-yellow-300 mb-2"></i>
+                                    <p class="font-bold text-sm">Đa Ngân Hàng</p>
+                                    <p class="text-xs text-pink-100 mt-1">Nhận tiền mọi Bank</p>
+                                </div>
+                                <div class="bg-white/15 backdrop-blur-md p-4 rounded-2xl border border-white/20 text-center">
+                                    <i class="fa-solid fa-percent text-3xl text-yellow-300 mb-2"></i>
+                                    <p class="font-bold text-sm">Phí Cạnh Tranh</p>
+                                    <p class="text-xs text-pink-100 mt-1">Báo giá rõ trước khi rút</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slider Prev / Next Controls -->
+        <button id="prevSlideBtn" aria-label="Slide trước" class="absolute left-3 sm:left-5 top-1/2 -translate-y-1/2 z-20 w-10 h-10 sm:w-11 sm:h-11 rounded-full bg-black/30 hover:bg-black/50 text-white flex items-center justify-center backdrop-blur-sm transition opacity-80 group-hover:opacity-100">
+            <i class="fa-solid fa-chevron-left"></i>
+        </button>
+        <button id="nextSlideBtn" aria-label="Slide tiếp theo" class="absolute right-3 sm:right-5 top-1/2 -translate-y-1/2 z-20 w-10 h-10 sm:w-11 sm:h-11 rounded-full bg-black/30 hover:bg-black/50 text-white flex items-center justify-center backdrop-blur-sm transition opacity-80 group-hover:opacity-100">
+            <i class="fa-solid fa-chevron-right"></i>
+        </button>
+
+        <!-- Slider Pagination Dots -->
+        <div id="sliderDots" class="absolute bottom-3.5 left-1/2 -translate-x-1/2 z-20 flex items-center gap-2 bg-black/25 backdrop-blur-sm px-3 py-1.5 rounded-full">
+            <button data-index="0" aria-label="Slide 1" class="dot-btn w-6 h-2 rounded-full bg-white transition-all"></button>
+            <button data-index="1" aria-label="Slide 2" class="dot-btn w-2 h-2 rounded-full bg-white/50 hover:bg-white/80 transition-all"></button>
+            <button data-index="2" aria-label="Slide 3" class="dot-btn w-2 h-2 rounded-full bg-white/50 hover:bg-white/80 transition-all"></button>
+        </div>
+    </section>
+
+    <!-- 3. THANH CAM KẾT 3 CỘT (FEATURES BAR) -->
+    <section class="bg-white border-b border-gray-100 py-6 sm:py-8">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <!-- Feature 1 -->
+                <div class="flex items-center gap-4 p-4 rounded-2xl bg-slate-50/70 hover:bg-blue-50/60 border border-slate-100 transition">
+                    <div class="w-14 h-14 rounded-2xl bg-blue-100 text-[#1b4f8c] flex items-center justify-center shrink-0 text-2xl shadow-sm">
+                        <i class="fa-solid fa-wallet"></i>
+                    </div>
+                    <div>
+                        <h3 class="text-sm font-extrabold text-[#1b4f8c] uppercase tracking-wide">RUTVITRASAU.COM</h3>
+                        <p class="text-xs text-gray-500 mt-1 leading-relaxed">Dịch vụ rút tiền ví trả sau 24/7, an toàn, tiện lợi</p>
+                    </div>
+                </div>
+
+                <!-- Feature 2 -->
+                <div class="flex items-center gap-4 p-4 rounded-2xl bg-slate-50/70 hover:bg-pink-50/60 border border-slate-100 transition">
+                    <div class="w-14 h-14 rounded-2xl bg-pink-100 text-[#a50064] flex items-center justify-center shrink-0 text-xl font-black shadow-sm">
+                        momo
+                    </div>
+                    <div>
+                        <h3 class="text-sm font-extrabold text-[#a50064] uppercase tracking-wide">LOẠI VÍ ÁP DỤNG</h3>
+                        <p class="text-xs text-gray-500 mt-1 leading-relaxed">Hỗ trợ đa dạng các ví trả sau phổ biến hiện nay</p>
+                    </div>
+                </div>
+
+                <!-- Feature 3 -->
+                <div class="flex items-center gap-4 p-4 rounded-2xl bg-slate-50/70 hover:bg-emerald-50/60 border border-slate-100 transition">
+                    <div class="w-14 h-14 rounded-2xl bg-emerald-100 text-emerald-600 flex items-center justify-center shrink-0 text-2xl shadow-sm">
+                        <i class="fa-solid fa-shield-halved"></i>
+                    </div>
+                    <div>
+                        <h3 class="text-sm font-extrabold text-emerald-700 uppercase tracking-wide">AN TOÀN TUYỆT ĐỐI</h3>
+                        <p class="text-xs text-gray-500 mt-1 leading-relaxed">Cam kết 100% bảo mật thông tin khách hàng</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. SECTION GIỚI THIỆU DỊCH VỤ (DỊCH VỤ RÚT VÍ TRẢ SAU UY TÍN) -->
+    <section id="dich-vu" class="py-14 sm:py-20 bg-gradient-to-b from-pink-50/30 to-white">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+                
+                <!-- Left Column: Phone Mockup & Floating Badges -->
+                <div class="lg:col-span-6 flex justify-center relative">
+                    <div class="relative w-full max-w-md flex justify-center py-6">
+                        <!-- Soft Pink Backdrop Circle -->
+                        <div class="w-72 h-72 sm:w-80 sm:h-80 rounded-full bg-gradient-to-tr from-pink-100 via-purple-50 to-amber-50 absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2"></div>
+
+                        <!-- Phone UI Card -->
+                        <div class="relative z-10 w-60 sm:w-64 bg-white rounded-[2.2rem] p-3 shadow-2xl border-4 border-pink-200">
+                            <div class="bg-gradient-to-b from-[#a50064] to-[#d82d8b] rounded-[1.6rem] p-4 text-white">
+                                <div class="flex justify-between items-center text-[10px] opacity-80 mb-3">
+                                    <span>9:41</span>
+                                    <span><i class="fa-solid fa-wifi"></i> <i class="fa-solid fa-battery-full"></i></span>
+                                </div>
+                                <div class="bg-white/15 backdrop-blur-sm rounded-xl p-3 mb-3">
+                                    <span class="text-[10px] text-pink-100 block">Hạn mức Ví Trả Sau khả dụng</span>
+                                    <span class="text-xl font-black tracking-tight">20.000.000 đ</span>
+                                </div>
+                                <div class="grid grid-cols-3 gap-2 text-center text-[10px] font-semibold">
+                                    <div class="bg-white/20 p-2 rounded-lg">
+                                        <i class="fa-solid fa-money-bill-wave block text-sm mb-1 text-yellow-300"></i>
+                                        Rút tiền
+                                    </div>
+                                    <div class="bg-white/20 p-2 rounded-lg">
+                                        <i class="fa-solid fa-qrcode block text-sm mb-1 text-cyan-200"></i>
+                                        Quét mã
+                                    </div>
+                                    <div class="bg-white/20 p-2 rounded-lg">
+                                        <i class="fa-solid fa-receipt block text-sm mb-1 text-emerald-200"></i>
+                                        Hóa đơn
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="p-3 space-y-2">
+                                <div class="flex items-center justify-between text-xs bg-gray-50 p-2 rounded-xl">
+                                    <span class="font-semibold text-gray-700">Giải ngân về Bank</span>
+                                    <span class="text-emerald-600 font-bold">+19.600.000đ</span>
+                                </div>
+                                <div class="flex items-center justify-between text-xs bg-pink-50 p-2 rounded-xl">
+                                    <span class="font-semibold text-[#a50064]">Trạng thái</span>
+                                    <span class="bg-emerald-500 text-white text-[10px] px-2 py-0.5 rounded-full font-bold">Thành công</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Floating Badge 1: Nhấn là rút -->
+                        <div class="animate-float absolute top-4 left-2 sm:left-4 z-20 bg-white px-3.5 py-2 rounded-2xl shadow-lg border border-pink-100 flex items-center gap-2.5">
+                            <div class="w-8 h-8 rounded-full bg-pink-100 text-[#a50064] flex items-center justify-center text-sm">
+                                <i class="fa-solid fa-hand-pointer"></i>
+                            </div>
+                            <div class="text-xs font-extrabold text-gray-800 leading-tight">
+                                Nhấn<br><span class="text-[#a50064]">là rút</span>
+                            </div>
+                        </div>
+
+                        <!-- Floating Badge 2: Đa dạng hóa đơn -->
+                        <div class="animate-float-delayed absolute top-6 right-1 sm:right-2 z-20 bg-white px-3.5 py-2 rounded-2xl shadow-lg border border-purple-100 flex items-center gap-2.5">
+                            <div class="w-8 h-8 rounded-full bg-purple-100 text-purple-700 flex items-center justify-center text-sm">
+                                <i class="fa-solid fa-file-invoice-dollar"></i>
+                            </div>
+                            <div class="text-xs font-extrabold text-gray-800 leading-tight">
+                                Đa dạng<br><span class="text-purple-700">hóa đơn</span>
+                            </div>
+                        </div>
+
+                        <!-- Floating Badge 3: Dịch vụ hỗ trợ 24/7 -->
+                        <div class="animate-float absolute bottom-3 left-4 sm:left-8 z-20 bg-white px-3.5 py-2 rounded-2xl shadow-lg border border-pink-100 flex items-center gap-2.5">
+                            <div class="w-8 h-8 rounded-full bg-[#a50064] text-white flex items-center justify-center text-xs font-black">
+                                24/7
+                            </div>
+                            <div class="text-xs font-extrabold text-gray-800 leading-tight">
+                                Dịch vụ<br><span class="text-[#a50064]">hỗ trợ 24/7</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Column: Content & CTA -->
+                <div class="lg:col-span-6 text-center lg:text-left">
+                    <span class="inline-block text-xs font-bold uppercase tracking-wider text-[#a50064] bg-pink-100 px-3 py-1 rounded-full mb-3">
+                        Giải pháp tài chính linh hoạt
+                    </span>
+                    <h2 class="text-2xl sm:text-3xl lg:text-4xl font-black text-[#880e4f] leading-snug">
+                        DỊCH VỤ RÚT VÍ TRẢ SAU UY TÍN
+                    </h2>
+                    <p class="text-gray-600 text-sm sm:text-base mt-4 leading-relaxed">
+                        Dịch vụ rút tiền ví trả sau an toàn, nhanh chóng, tiện dụng. Thông tin tư vấn minh bạch, rõ ràng. Chi phí rút hợp lý, nhận tiền chuyển khoản trực tiếp vào tài khoản ngân hàng chỉ sau <strong class="text-gray-900">03 phút giao dịch</strong>.
+                    </p>
+                    <div class="mt-6 flex flex-wrap justify-center lg:justify-start gap-3">
+                        <button onclick="openFeeModal()" class="bg-gradient-to-r from-[#a50064] to-[#d82d8b] hover:opacity-95 text-white font-bold text-xs sm:text-sm uppercase tracking-wider px-7 py-3.5 rounded-full shadow-lg shadow-pink-200 transition transform hover:-translate-y-0.5">
+                            BIỂU PHÍ DỊCH VỤ
+                        </button>
+                        <a href="#dang-ky-rut-vi" class="bg-white hover:bg-pink-50 text-[#a50064] border border-pink-200 font-bold text-xs sm:text-sm uppercase tracking-wider px-6 py-3.5 rounded-full transition">
+                            Rút Tiền Ngay <i class="fa-solid fa-arrow-right ml-1"></i>
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. SECTION QUY TRÌNH (CÁCH RÚT VÍ TRẢ SAU AN TOÀN) -->
+    <section id="quy-trinh" class="py-16 sm:py-20 bg-gradient-to-br from-[#dcecfb] via-[#ebf4fc] to-[#d4e7fa] relative overflow-hidden">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+                
+                <!-- Left Column -->
+                <div class="lg:col-span-5 text-center lg:text-left">
+                    <h2 class="text-2xl sm:text-3xl font-black text-[#1b4f8c] uppercase leading-snug">
+                        CÁCH RÚT VÍ TRẢ SAU AN TOÀN?
+                    </h2>
+                    <p class="text-gray-600 text-sm sm:text-base mt-4 leading-relaxed">
+                        Các thông tin giúp bạn rút ví trả sau một cách an toàn, không bị khoá tài khoản trên APP hoặc không bị khoá ví trả sau khi sử dụng dịch vụ rút ví trả sau tại hệ thống của chúng tôi.
+                    </p>
+                    <div class="mt-6">
+                        <a href="#dang-ky-rut-vi" class="inline-block bg-[#244b7a] hover:bg-[#1a385c] text-white font-bold text-xs uppercase tracking-wider px-7 py-3.5 rounded-full shadow-md transition">
+                            QUY TRÌNH RÚT VÍ
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Right Column: 4-Step Closed-Loop Diagram -->
+                <div class="lg:col-span-7">
+                    <div class="bg-white/90 backdrop-blur-md rounded-3xl p-6 sm:p-8 shadow-xl border border-white relative">
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-5 relative">
+                            
+                            <!-- Step 1 -->
+                            <div class="bg-blue-50/80 border border-blue-100 rounded-2xl p-4 relative hover:shadow-md transition">
+                                <div class="flex items-center gap-3 mb-2">
+                                    <span class="w-8 h-8 rounded-full bg-[#1b4f8c] text-white font-black text-sm flex items-center justify-center shrink-0">1</span>
+                                    <h3 class="font-extrabold text-sm text-[#1b4f8c]">Liên hệ tư vấn</h3>
+                                </div>
+                                <p class="text-xs text-gray-600 leading-relaxed">
+                                    Khách hàng điền form hoặc nhắn Zalo/Hotline để được tư vấn hạn mức & biểu phí phù hợp.
+                                </p>
+                            </div>
+
+                            <!-- Step 2 -->
+                            <div class="bg-emerald-50/80 border border-emerald-100 rounded-2xl p-4 relative hover:shadow-md transition">
+                                <div class="flex items-center gap-3 mb-2">
+                                    <span class="w-8 h-8 rounded-full bg-emerald-600 text-white font-black text-sm flex items-center justify-center shrink-0">2</span>
+                                    <h3 class="font-extrabold text-sm text-emerald-800">Lựa chọn giao dịch</h3>
+                                </div>
+                                <p class="text-xs text-gray-600 leading-relaxed">
+                                    Xác nhận loại ví (MoMo, ZaloPay, Kredivo...), số tiền cần rút và thông tin tài khoản nhận tiền.
+                                </p>
+                            </div>
+
+                            <!-- Step 4 (Positioned bottom-left for circular flow on desktop) -->
+                            <div class="bg-purple-50/80 border border-purple-100 rounded-2xl p-4 relative hover:shadow-md transition order-4 sm:order-3">
+                                <div class="flex items-center gap-3 mb-2">
+                                    <span class="w-8 h-8 rounded-full bg-purple-700 text-white font-black text-sm flex items-center justify-center shrink-0">4</span>
+                                    <h3 class="font-extrabold text-sm text-purple-900">Nhận tiền</h3>
+                                </div>
+                                <p class="text-xs text-gray-600 leading-relaxed">
+                                    Tiền được chuyển khoản trực tiếp vào tài khoản ngân hàng chính chủ chỉ sau 3 phút.
+                                </p>
+                            </div>
+
+                            <!-- Step 3 -->
+                            <div class="bg-amber-50/80 border border-amber-100 rounded-2xl p-4 relative hover:shadow-md transition order-3 sm:order-4">
+                                <div class="flex items-center gap-3 mb-2">
+                                    <span class="w-8 h-8 rounded-full bg-amber-500 text-white font-black text-sm flex items-center justify-center shrink-0">3</span>
+                                    <h3 class="font-extrabold text-sm text-amber-800">Xử lý giao dịch</h3>
+                                </div>
+                                <p class="text-xs text-gray-600 leading-relaxed">
+                                    Hệ thống gửi mã thanh toán hóa đơn/đối tác uy tín, bảo mật tuyệt đối không giữ tài khoản.
+                                </p>
+                            </div>
+
+                        </div>
+
+                        <!-- Center Cycle Indicator (Desktop) -->
+                        <div class="hidden sm:flex absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-14 h-14 rounded-full bg-white shadow-lg border-2 border-blue-200 items-center justify-center text-[#1b4f8c]">
+                            <i class="fa-solid fa-arrows-rotate text-xl"></i>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. SECTION VỀ CHÚNG TÔI (NỀN TỐI XANH ĐEN #243342) -->
+    <section id="ve-chung-toi" class="bg-[#243342] text-white py-16 sm:py-20 border-t-4 border-amber-400">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+                
+                <!-- Left Content -->
+                <div class="lg:col-span-6 space-y-4">
+                    <span class="text-amber-400 text-xs font-extrabold uppercase tracking-widest block">
+                        VỀ CHÚNG TÔI
+                    </span>
+                    <h2 class="text-2xl sm:text-3xl font-bold italic text-white">
+                        Dịch vụ rút tiền ví trả sau
+                    </h2>
+                    <p class="text-gray-300 text-sm leading-relaxed">
+                        <strong class="text-white">Rutvitrasau.com</strong> là website cung cấp tới quý khách hàng dịch vụ rút tiền ví trả sau Momo, Viettel money, Zalo pay, Kredivo, Home PayLater...
+                    </p>
+                    <p class="text-gray-300 text-sm leading-relaxed">
+                        <strong class="text-white">Rutvitrasau.com</strong> được thành lập từ năm 2018, với hơn <span class="text-amber-400 font-bold">10.000 giao dịch mỗi năm</span>, chúng tôi luôn mong muốn mang tới quý khách hàng dịch vụ chất lượng và uy tín. Trải qua nhiều biến động của thị trường ngày nay, chúng tôi luôn luôn cố gắng xây dựng thương hiệu và trau dồi kinh nghiệm, để có thể đồng hành cùng quý khách trên những chặng đường phía trước.
+                    </p>
+                    <div class="grid grid-cols-3 gap-4 pt-3 border-t border-white/10">
+                        <div>
+                            <div class="text-2xl font-black text-amber-400">2018</div>
+                            <div class="text-xs text-gray-400">Năm thành lập</div>
+                        </div>
+                        <div>
+                            <div class="text-2xl font-black text-amber-400">10K+</div>
+                            <div class="text-xs text-gray-400">Giao dịch / năm</div>
+                        </div>
+                        <div>
+                            <div class="text-2xl font-black text-amber-400">99.8%</div>
+                            <div class="text-xs text-gray-400">Khách hài lòng</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Image -->
+                <div class="lg:col-span-6">
+                    <div class="rounded-2xl overflow-hidden shadow-2xl border border-white/10 relative group">
+                        <img 
+                            src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=900&q=80" 
+                            onerror="this.src='https://placehold.co/800x500/1e293b/ffffff?text=Doi+Ngu+Ho+Tro+RutViTraSau.com'"
+                            alt="Đội ngũ nhân viên hỗ trợ rút ví trả sau chuyên nghiệp" 
+                            class="w-full h-64 sm:h-80 object-cover group-hover:scale-105 transition duration-500"
+                        >
+                        <div class="absolute inset-0 bg-gradient-to-t from-[#243342]/80 via-transparent to-transparent"></div>
+                        <div class="absolute bottom-4 left-4 right-4 flex items-center justify-between text-xs">
+                            <span class="bg-black/50 backdrop-blur-sm px-3 py-1.5 rounded-lg text-gray-200">
+                                <i class="fa-solid fa-building text-amber-400 mr-1.5"></i> Văn phòng hỗ trợ trực tiếp & Online 24/7
+                            </span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. SECTION CÂU HỎI PHỔ BIẾN & FORM ĐĂNG KÝ RÚT VÍ (THEO YÊU CẦU ĐẶC BIỆT) -->
+    <section id="dang-ky-rut-vi" class="py-16 sm:py-20 bg-white">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
+                
+                <!-- Cột Trái: CÂU HỎI PHỔ BIẾN (ACCORDION) -->
+                <div id="hoi-dap" class="lg:col-span-6">
+                    <h2 class="text-lg sm:text-xl font-black text-gray-900 uppercase tracking-wide mb-6 pb-2 border-b-2 border-gray-100">
+                        CÂU HỎI PHỔ BIẾN
+                    </h2>
+
+                    <div id="faqAccordion" class="divide-y divide-gray-200 border-t border-b border-gray-200">
+                        <!-- FAQ 1 -->
+                        <div class="faq-item">
+                            <button type="button" class="faq-btn w-full py-4 text-left flex items-center justify-between gap-3 text-sm font-semibold text-gray-700 hover:text-[#1b4f8c] transition">
+                                <span class="flex items-center gap-3">
+                                    <i class="fa-solid fa-chevron-down text-xs text-gray-400 transition-transform duration-300"></i>
+                                    Tôi có thể rút tiền các ví trả sau nào?
+                                </span>
+                            </button>
+                            <div class="faq-content hidden pb-4 pl-6 pr-2 text-xs sm:text-sm text-gray-600 leading-relaxed">
+                                Chúng tôi hỗ trợ rút hầu hết các ví trả sau và ứng dụng mua trước trả sau phổ biến hiện nay như: <strong>Ví Trả Sau MoMo, ZaloPay, Kredivo, Home PayLater, SPayLater (Shopee), Muadee by HDBank, Viettel Money, TNEX</strong> và các loại thẻ tín dụng VISA/Mastercard.
+                            </div>
+                        </div>
+
+                        <!-- FAQ 2 -->
+                        <div class="faq-item">
+                            <button type="button" class="faq-btn w-full py-4 text-left flex items-center justify-between gap-3 text-sm font-semibold text-gray-700 hover:text-[#1b4f8c] transition">
+                                <span class="flex items-center gap-3">
+                                    <i class="fa-solid fa-chevron-down text-xs text-gray-400 transition-transform duration-300"></i>
+                                    Giao dịch tại rutvitrasau.com an toàn không?
+                                </span>
+                            </button>
+                            <div class="faq-content hidden pb-4 pl-6 pr-2 text-xs sm:text-sm text-gray-600 leading-relaxed">
+                                Tuyệt đối an toàn. Chúng tôi thực hiện thanh toán qua các cổng hóa đơn và đối tác thương mại hợp lệ, không bao giờ yêu cầu mật khẩu đăng nhập hay mã OTP ví của bạn, đảm bảo tài khoản luôn an toàn và không bị khóa hạn mức.
+                            </div>
+                        </div>
+
+                        <!-- FAQ 3 -->
+                        <div class="faq-item">
+                            <button type="button" class="faq-btn w-full py-4 text-left flex items-center justify-between gap-3 text-sm font-semibold text-gray-700 hover:text-[#1b4f8c] transition">
+                                <span class="flex items-center gap-3">
+                                    <i class="fa-solid fa-chevron-down text-xs text-gray-400 transition-transform duration-300"></i>
+                                    Tôi rút được tối đa bao nhiêu tiền từ ví?
+                                </span>
+                            </button>
+                            <div class="faq-content hidden pb-4 pl-6 pr-2 text-xs sm:text-sm text-gray-600 leading-relaxed">
+                                Bạn có thể rút lên đến <strong>100% hạn mức khả dụng</strong> được cấp trên ví trả sau của mình (từ 500.000đ đến 50.000.000đ tùy theo từng loại ví và hạn mức tài khoản của bạn).
+                            </div>
+                        </div>
+
+                        <!-- FAQ 4 -->
+                        <div class="faq-item">
+                            <button type="button" class="faq-btn w-full py-4 text-left flex items-center justify-between gap-3 text-sm font-semibold text-gray-700 hover:text-[#1b4f8c] transition">
+                                <span class="flex items-center gap-3">
+                                    <i class="fa-solid fa-chevron-down text-xs text-gray-400 transition-transform duration-300"></i>
+                                    Phí rút ví trả sau là bao nhiêu?
+                                </span>
+                            </button>
+                            <div class="faq-content hidden pb-4 pl-6 pr-2 text-xs sm:text-sm text-gray-600 leading-relaxed">
+                                Phí dịch vụ cực kỳ cạnh tranh, dao động chỉ từ <strong>1.5% - 4%</strong> tùy thuộc vào loại ví trả sau và số tiền bạn muốn rút. Nhân viên sẽ báo rõ số tiền thực nhận trước khi bạn tiến hành giao dịch.
+                            </div>
+                        </div>
+
+                        <!-- FAQ 5 -->
+                        <div class="faq-item">
+                            <button type="button" class="faq-btn w-full py-4 text-left flex items-center justify-between gap-3 text-sm font-semibold text-gray-700 hover:text-[#1b4f8c] transition">
+                                <span class="flex items-center gap-3">
+                                    <i class="fa-solid fa-chevron-down text-xs text-gray-400 transition-transform duration-300"></i>
+                                    Sau bao lâu thì tôi nhận được tiền của mình?
+                                </span>
+                            </button>
+                            <div class="faq-content hidden pb-4 pl-6 pr-2 text-xs sm:text-sm text-gray-600 leading-relaxed">
+                                Ngay sau khi giao dịch trên ví hoàn tất, hệ thống sẽ chuyển khoản ngay lập tức vào tài khoản ngân hàng của bạn chỉ trong vòng <strong>03 - 05 phút</strong> (hỗ trợ 24/7 kể cả cuối tuần và ngày lễ).
+                            </div>
+                        </div>
+
+                        <!-- FAQ 6 -->
+                        <div class="faq-item">
+                            <button type="button" class="faq-btn w-full py-4 text-left flex items-center justify-between gap-3 text-sm font-semibold text-gray-700 hover:text-[#1b4f8c] transition">
+                                <span class="flex items-center gap-3">
+                                    <i class="fa-solid fa-chevron-down text-xs text-gray-400 transition-transform duration-300"></i>
+                                    Cách thức liên hệ để rút tiền ví trả sau?
+                                </span>
+                            </button>
+                            <div class="faq-content hidden pb-4 pl-6 pr-2 text-xs sm:text-sm text-gray-600 leading-relaxed">
+                                Bạn chỉ cần điền đầy đủ thông tin vào biểu mẫu <strong>Đăng Ký Rút Ví</strong> ngay bên cạnh, hoặc liên hệ trực tiếp qua Hotline/Zalo: <strong>0879.30.10.30</strong> để được hỗ trợ ngay lập tức.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Cột Phải: FORM ĐĂNG KÝ RÚT VÍ / LIÊN HỆ VỚI CHÚNG TÔI -->
+                <div class="lg:col-span-6">
+                    <div class="bg-slate-50 rounded-2xl p-6 sm:p-8 border border-slate-200/90 shadow-lg">
+                        <div class="flex items-center justify-between mb-5 pb-3 border-b border-slate-200">
+                            <div>
+                                <h2 class="text-lg sm:text-xl font-black text-gray-900 uppercase tracking-wide">
+                                    ĐĂNG KÝ RÚT VÍ / LIÊN HỆ
+                                </h2>
+                                <p class="text-xs text-gray-500 mt-0.5">Điền thông tin bên dưới, chuyên viên sẽ xử lý ngay sau 1 phút</p>
+                            </div>
+                            <span class="w-10 h-10 rounded-xl bg-blue-100 text-[#1b4f8c] flex items-center justify-center text-lg">
+                                <i class="fa-solid fa-file-signature"></i>
+                            </span>
+                        </div>
+
+                        <form id="withdrawForm" class="space-y-4" novalidate>
+                            <!-- Họ và tên -->
+                            <div>
+                                <label for="fullName" class="block text-xs font-bold text-gray-700 mb-1.5">
+                                    Họ và tên <span class="text-red-500">*</span>
+                                </label>
+                                <input type="text" id="fullName" name="fullName" required placeholder="Nhập họ và tên của bạn (VD: Nguyễn Văn A)"
+                                    class="w-full px-3.5 py-2.5 text-sm bg-white border border-gray-300 rounded-xl focus:outline-none focus:ring-2 focus:ring-[#1b4f8c]/20 focus:border-[#1b4f8c] transition">
+                            </div>
+
+                            <!-- Số điện thoại / Zalo -->
+                            <div>
+                                <label for="phoneZalo" class="block text-xs font-bold text-gray-700 mb-1.5">
+                                    Số điện thoại / Zalo liên hệ <span class="text-red-500">*</span>
+                                </label>
+                                <input type="tel" id="phoneZalo" name="phoneZalo" required placeholder="Nhập số điện thoại dùng Zalo (VD: 0912345678)"
+                                    class="w-full px-3.5 py-2.5 text-sm bg-white border border-gray-300 rounded-xl focus:outline-none focus:ring-2 focus:ring-[#1b4f8c]/20 focus:border-[#1b4f8c] transition">
+                            </div>
+
+                            <!-- Tên ví muốn rút -->
+                            <div>
+                                <label for="walletName" class="block text-xs font-bold text-gray-700 mb-1.5">
+                                    Tên ví muốn rút <span class="text-red-500">*</span>
+                                </label>
+                                <div class="relative">
+                                    <select id="walletName" name="walletName" required
+                                        class="w-full px-3.5 py-2.5 text-sm bg-white border border-gray-300 rounded-xl appearance-none focus:outline-none focus:ring-2 focus:ring-[#1b4f8c]/20 focus:border-[#1b4f8c] transition font-medium text-gray-800">
+                                        <option value="" disabled selected>-- Chọn loại ví trả sau muốn rút --</option>
+                                        <option value="Ví Trả Sau MoMo">Ví Trả Sau MoMo</option>
+                                        <option value="Ví Trả Sau ZaloPay">Ví Trả Sau ZaloPay</option>
+                                        <option value="Kredivo Việt Nam">Kredivo Việt Nam</option>
+                                        <option value="Home PayLater">Home PayLater (Home Credit)</option>
+                                        <option value="SPayLater (ShopeePay)">SPayLater (ShopeePay)</option>
+                                        <option value="Muadee by HDBank">Muadee by HDBank</option>
+                                        <option value="Viettel Money (PayLater)">Viettel Money (PayLater)</option>
+                                        <option value="Ví Trả Sau TNEX">Ví Trả Sau TNEX</option>
+                                        <option value="HD SAISON">HD SAISON</option>
+                                        <option value="Thẻ Tín Dụng VISA / Mastercard">Thẻ Tín Dụng VISA / Mastercard</option>
+                                    </select>
+                                    <i class="fa-solid fa-chevron-down text-xs text-gray-400 absolute right-3.5 top-3.5 pointer-events-none"></i>
+                                </div>
+                            </div>
+
+                            <!-- Số tiền muốn rút -->
+                            <div>
+                                <div class="flex justify-between items-center mb-1.5">
+                                    <label for="withdrawAmount" class="block text-xs font-bold text-gray-700">
+                                        Số tiền muốn rút (VNĐ) <span class="text-red-500">*</span>
+                                    </label>
+                                    <div class="flex gap-1.5">
+                                        <button type="button" onclick="setQuickAmount(2000000)" class="text-[11px] bg-blue-100 hover:bg-blue-200 text-[#1b4f8c] font-semibold px-2 py-0.5 rounded-md transition">2Tr</button>
+                                        <button type="button" onclick="setQuickAmount(5000000)" class="text-[11px] bg-blue-100 hover:bg-blue-200 text-[#1b4f8c] font-semibold px-2 py-0.5 rounded-md transition">5Tr</button>
+                                        <button type="button" onclick="setQuickAmount(10000000)" class="text-[11px] bg-blue-100 hover:bg-blue-200 text-[#1b4f8c] font-semibold px-2 py-0.5 rounded-md transition">10Tr</button>
+                                    </div>
+                                </div>
+                                <div class="relative">
+                                    <input type="text" id="withdrawAmount" name="withdrawAmount" inputmode="numeric" required placeholder="VD: 5,000,000"
+                                        class="w-full pl-3.5 pr-14 py-2.5 text-sm font-bold text-gray-900 bg-white border border-gray-300 rounded-xl focus:outline-none focus:ring-2 focus:ring-[#1b4f8c]/20 focus:border-[#1b4f8c] transition">
+                                    <span class="absolute right-3.5 top-2.5 text-xs font-bold text-gray-400">VNĐ</span>
+                                </div>
+
+                                <!-- Box Ước tính thực nhận tự động -->
+                                <div id="estimateBox" class="mt-2.5 bg-emerald-50 border border-emerald-200 rounded-xl p-3 flex items-center justify-between text-xs">
+                                    <span class="text-emerald-800 font-medium">
+                                        <i class="fa-solid fa-calculator mr-1.5 text-emerald-600"></i> Ước tính thực nhận (tạm tính):
+                                    </span>
+                                    <strong id="estimatedReceiveText" class="text-sm sm:text-base font-black text-emerald-700">0 đ</strong>
+                                </div>
+                            </div>
+
+                            <!-- Ghi chú / Nội dung -->
+                            <div>
+                                <label for="noteContent" class="block text-xs font-bold text-gray-700 mb-1.5">
+                                    Ghi chú / Nội dung (tùy chọn)
+                                </label>
+                                <textarea id="noteContent" name="noteContent" rows="2" placeholder="Ví dụ: Cần rút gấp qua Zalo, ngân hàng nhận Vietcombank..."
+                                    class="w-full px-3.5 py-2 text-sm bg-white border border-gray-300 rounded-xl focus:outline-none focus:ring-2 focus:ring-[#1b4f8c]/20 focus:border-[#1b4f8c] transition"></textarea>
+                            </div>
+
+                            <!-- Error Alert Inline -->
+                            <div id="formErrorAlert" class="hidden bg-red-50 border border-red-200 text-red-700 text-xs font-medium px-3.5 py-2.5 rounded-xl flex items-center gap-2">
+                                <i class="fa-solid fa-circle-exclamation"></i>
+                                <span id="formErrorMsg">Vui lòng điền đầy đủ thông tin bắt buộc.</span>
+                            </div>
+
+                            <!-- Submit Button -->
+                            <button type="submit"
+                                class="w-full bg-gradient-to-r from-[#244b7a] to-[#1b4f8c] hover:from-[#1b4f8c] hover:to-[#133863] text-white font-extrabold text-sm uppercase tracking-wider py-3.5 px-6 rounded-xl shadow-md hover:shadow-lg transition transform active:scale-[0.99] flex items-center justify-center gap-2">
+                                <i class="fa-solid fa-paper-plane"></i> GỬI YÊU CẦU RÚT VÍ
+                            </button>
+                        </form>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- 8. THANH BANNER CTA PHỤ & FOOTER -->
+    <section class="bg-[#243342] text-white py-8 border-b border-gray-600/40">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-center sm:text-left">
+            <div>
+                <h3 class="text-lg sm:text-xl font-black uppercase tracking-wide">DỊCH VỤ RÚT VÍ TRẢ SAU 24/7</h3>
+                <p class="text-xs sm:text-sm text-gray-300 mt-1">Hotline / Zalo hỗ trợ trực tiếp: <strong class="text-amber-400">0879.30.10.30</strong></p>
+            </div>
+            <a href="tel:0879301030" class="border-2 border-white/80 hover:bg-white hover:text-[#243342] text-white font-bold text-xs uppercase tracking-wider px-7 py-3 rounded-lg transition">
+                TƯ VẤN MIỄN PHÍ
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer 3 Cột -->
+    <footer class="bg-[#595959] text-gray-200 pt-12 pb-6 text-xs">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-10 pb-10 border-b border-gray-500">
+                
+                <!-- Cột 1: Về chúng tôi -->
+                <div>
+                    <h4 class="text-white font-extrabold uppercase tracking-wider text-sm mb-4">VỀ CHÚNG TÔI</h4>
+                    <p class="leading-relaxed text-gray-300 mb-4">
+                        Được thành lập từ năm 2018, với hơn 10.000 giao dịch mỗi năm. Website <strong class="text-white">rutvitrasau.com</strong> cam kết mang tới quý vị dịch vụ chất lượng và uy tín.
+                    </p>
+                    <ul class="space-y-2 text-gray-200">
+                        <li><i class="fa-solid fa-phone text-amber-400 w-4"></i> Hotline: <a href="tel:0879301030" class="hover:underline font-semibold">0879.30.10.30</a></li>
+                        <li><i class="fa-solid fa-comment-dots text-sky-400 w-4"></i> Zalo: <span class="font-semibold">0879.30.10.30</span></li>
+                        <li><i class="fa-solid fa-envelope text-emerald-400 w-4"></i> Email: cskh@rutvitrasau.com</li>
+                    </ul>
+                </div>
+
+                <!-- Cột 2: Hướng dẫn mới nhất -->
+                <div>
+                    <h4 class="text-white font-extrabold uppercase tracking-wider text-sm mb-4">HƯỚNG DẪN MỚI NHẤT</h4>
+                    <div class="space-y-3.5">
+                        <a href="#hoi-dap" class="flex items-start gap-3 group">
+                            <div class="border border-gray-400 rounded px-2 py-1 text-center shrink-0 leading-tight group-hover:border-amber-400 transition">
+                                <span class="block font-bold text-white">27</span>
+                                <span class="text-[10px] text-gray-300">Th11</span>
+                            </div>
+                            <span class="text-gray-200 group-hover:text-white leading-snug transition">
+                                Cách đóng tiền điện nước online để nhận hoàn phí 2%
+                            </span>
+                        </a>
+
+                        <a href="#hoi-dap" class="flex items-start gap-3 group">
+                            <div class="border border-gray-400 rounded px-2 py-1 text-center shrink-0 leading-tight group-hover:border-amber-400 transition">
+                                <span class="block font-bold text-white">07</span>
+                                <span class="text-[10px] text-gray-300">Th11</span>
+                            </div>
+                            <span class="text-gray-200 group-hover:text-white leading-snug transition">
+                                Bật mí về cách rút ví trả sau Momo an toàn không khóa ví
+                            </span>
+                        </a>
+
+                        <a href="#hoi-dap" class="flex items-start gap-3 group">
+                            <div class="border border-gray-400 rounded px-2 py-1 text-center shrink-0 leading-tight group-hover:border-amber-400 transition">
+                                <span class="block font-bold text-white">01</span>
+                                <span class="text-[10px] text-gray-300">Th11</span>
+                            </div>
+                            <span class="text-gray-200 group-hover:text-white leading-snug transition">
+                                Dịch vụ thu hộ hoá đơn, hoàn phí lên đến 2.5%
+                            </span>
+                        </a>
+
+                        <a href="#hoi-dap" class="flex items-start gap-3 group">
+                            <div class="border border-gray-400 rounded px-2 py-1 text-center shrink-0 leading-tight group-hover:border-amber-400 transition">
+                                <span class="block font-bold text-white">29</span>
+                                <span class="text-[10px] text-gray-300">Th10</span>
+                            </div>
+                            <span class="text-gray-200 group-hover:text-white leading-snug transition">
+                                Tuyển cộng tác viên dịch vụ thu hộ toàn quốc chiết khấu cao
+                            </span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Cột 3: Lịch Tháng 12 2026 -->
+                <div>
+                    <h4 class="text-white font-extrabold uppercase tracking-wider text-sm mb-4 text-center md:text-left">LỊCH HOẠT ĐỘNG</h4>
+                    <div class="bg-[#4a4a4a] rounded-xl p-4 border border-gray-500/60 max-w-xs mx-auto md:mx-0">
+                        <div class="text-center font-bold text-white mb-2.5">Tháng 12 2026</div>
+                        <div class="grid grid-cols-7 gap-1 text-center text-[11px] font-bold text-gray-300 mb-1.5">
+                            <span>H</span><span>B</span><span>T</span><span>N</span><span>S</span><span>B</span><span class="text-amber-300">C</span>
+                        </div>
+                        <div class="grid grid-cols-7 gap-1 text-center text-[11px] text-gray-200">
+                            <span></span><span>1</span><span>2</span><span>3</span>
+                            <span class="bg-amber-500 text-gray-900 font-black rounded">4</span>
+                            <span>5</span><span>6</span>
+                            <span>7</span><span>8</span><span>9</span><span>10</span><span>11</span><span>12</span><span>13</span>
+                            <span>14</span><span>15</span><span>16</span><span>17</span><span>18</span><span>19</span><span>20</span>
+                            <span>21</span><span>22</span><span>23</span><span>24</span><span>25</span><span>26</span><span>27</span>
+                            <span>28</span><span>29</span><span>30</span><span>31</span><span></span><span></span><span></span>
+                        </div>
+                        <div class="mt-2 pt-2 border-t border-gray-500/60 text-[10px] text-gray-300 flex justify-between">
+                            <span>« Th11</span>
+                            <span class="text-emerald-300 font-semibold">● Online 24/7</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Copyright Bottom -->
+            <div class="pt-5 flex flex-col sm:flex-row items-center justify-between gap-3 text-[11px] text-gray-300">
+                <p>Copyright 2026 © <strong class="text-white">rutvitrasau.com</strong>. All rights reserved.</p>
+                <div class="flex items-center gap-2">
+                    <span class="bg-gray-600 px-2.5 py-1 rounded text-[10px] font-bold">VISA</span>
+                    <span class="bg-gray-600 px-2.5 py-1 rounded text-[10px] font-bold">Mastercard</span>
+                    <span class="bg-gray-600 px-2.5 py-1 rounded text-[10px] font-bold">MoMo</span>
+                    <span class="bg-gray-600 px-2.5 py-1 rounded text-[10px] font-bold">ZaloPay</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- FLOATING CONTACT BUTTONS (GÓC MÀN HÌNH) -->
+    <div class="fixed bottom-5 right-4 sm:right-6 z-40 flex flex-col gap-3">
+        <!-- Zalo Button -->
+        <a href="#dang-ky-rut-vi" title="Chat Zalo Tư Vấn" class="relative pulse-ring w-12 h-12 rounded-full bg-sky-500 hover:bg-sky-600 text-white shadow-lg flex items-center justify-center font-black text-xs transition transform hover:scale-110">
+            Zalo
+        </a>
+        <!-- Hotline Button -->
+        <a href="tel:0879301030" title="Gọi Hotline 0879.30.10.30" class="relative pulse-ring w-12 h-12 rounded-full bg-red-600 hover:bg-red-700 text-white shadow-lg flex items-center justify-center text-lg transition transform hover:scale-110">
+            <i class="fa-solid fa-phone-volume"></i>
+        </a>
+    </div>
+
+    <!-- MODAL 1: BIỂU PHÍ DỊCH VỤ -->
+    <div id="feeModal" class="fixed inset-0 z-50 hidden bg-black/60 backdrop-blur-sm flex items-center justify-center p-4">
+        <div class="bg-white rounded-2xl max-w-lg w-full p-6 shadow-2xl relative animate-[fadeIn_0.2s_ease-out]">
+            <button onclick="closeFeeModal()" aria-label="Đóng" class="absolute top-4 right-4 w-8 h-8 rounded-full bg-gray-100 hover:bg-gray-200 text-gray-600 flex items-center justify-center">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+            <h3 class="text-lg font-black text-[#a50064] uppercase mb-1">Biểu Phí Rút Ví Trả Sau Tham Khảo</h3>
+            <p class="text-xs text-gray-500 mb-4">Áp dụng cho giao dịch chuyển khoản ngân hàng 24/7</p>
+            
+            <div class="overflow-hidden rounded-xl border border-gray-200 text-xs">
+                <table class="w-full text-left">
+                    <thead class="bg-pink-50 text-[#a50064] font-bold">
+                        <tr>
+                            <th class="py-2.5 px-3">Loại Ví Trả Sau</th>
+                            <th class="py-2.5 px-3">Phí Tham Khảo</th>
+                            <th class="py-2.5 px-3">Thời Gian</th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y divide-gray-100 text-gray-700">
+                        <tr>
+                            <td class="py-2.5 px-3 font-semibold">Ví Trả Sau MoMo</td>
+                            <td class="py-2.5 px-3 text-emerald-600 font-bold">Từ 2.0% - 3.5%</td>
+                            <td class="py-2.5 px-3">3 phút</td>
+                        </tr>
+                        <tr>
+                            <td class="py-2.5 px-3 font-semibold">ZaloPay / Viettel Money</td>
+                            <td class="py-2.5 px-3 text-emerald-600 font-bold">Từ 2.0% - 3.5%</td>
+                            <td class="py-2.5 px-3">3 phút</td>
+                        </tr>
+                        <tr>
+                            <td class="py-2.5 px-3 font-semibold">Kredivo / Home PayLater</td>
+                            <td class="py-2.5 px-3 text-emerald-600 font-bold">Từ 2.5% - 4.0%</td>
+                            <td class="py-2.5 px-3">3 - 5 phút</td>
+                        </tr>
+                        <tr>
+                            <td class="py-2.5 px-3 font-semibold">Thẻ Tín Dụng VISA/MC</td>
+                            <td class="py-2.5 px-3 text-emerald-600 font-bold">Chỉ từ 1.5%</td>
+                            <td class="py-2.5 px-3">Ngay lập tức</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="mt-5 flex justify-end gap-2">
+                <button onclick="closeFeeModal()" class="px-4 py-2 text-xs font-bold text-gray-600 hover:bg-gray-100 rounded-xl">Đóng</button>
+                <a href="#dang-ky-rut-vi" onclick="closeFeeModal()" class="px-5 py-2 text-xs font-bold bg-[#a50064] text-white rounded-xl hover:opacity-90">Đăng Ký Rút Ngay</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- MODAL 2: XÁC NHẬN ĐĂNG KÝ RÚT VÍ THÀNH CÔNG -->
+    <div id="successModal" class="fixed inset-0 z-50 hidden bg-black/60 backdrop-blur-sm flex items-center justify-center p-4">
+        <div class="bg-white rounded-3xl max-w-md w-full p-6 sm:p-7 shadow-2xl text-center relative">
+            <div class="w-16 h-16 rounded-full bg-emerald-100 text-emerald-600 flex items-center justify-center text-3xl mx-auto mb-4">
+                <i class="fa-solid fa-circle-check"></i>
+            </div>
+            <h3 class="text-xl font-black text-gray-900">Gửi Yêu Cầu Thành Công!</h3>
+            <p class="text-xs sm:text-sm text-gray-600 mt-1.5">
+                Hệ thống đã tiếp nhận thông tin rút ví của bạn. Chuyên viên sẽ liên hệ qua Zalo/SĐT trong 1 phút.
+            </p>
+
+            <!-- Summary Card -->
+            <div class="mt-4 bg-slate-50 border border-slate-200 rounded-2xl p-4 text-left text-xs space-y-2">
+                <div class="flex justify-between">
+                    <span class="text-gray-500">Khách hàng:</span>
+                    <strong id="summaryName" class="text-gray-900"></strong>
+                </div>
+                <div class="flex justify-between">
+                    <span class="text-gray-500">SĐT / Zalo:</span>
+                    <strong id="summaryPhone" class="text-gray-900"></strong>
+                </div>
+                <div class="flex justify-between">
+                    <span class="text-gray-500">Loại ví rút:</span>
+                    <strong id="summaryWallet" class="text-[#1b4f8c]"></strong>
+                </div>
+                <div class="flex justify-between">
+                    <span class="text-gray-500">Số tiền muốn rút:</span>
+                    <strong id="summaryAmount" class="text-gray-900"></strong>
+                </div>
+                <div class="flex justify-between pt-2 border-t border-slate-200">
+                    <span class="text-gray-600 font-semibold">Ước tính thực nhận:</span>
+                    <strong id="summaryReceive" class="text-emerald-600 text-sm font-black"></strong>
+                </div>
+            </div>
+
+            <div class="mt-5 flex flex-col sm:flex-row gap-2.5">
+                <a href="tel:0879301030" class="flex-1 bg-amber-500 hover:bg-amber-600 text-white font-bold text-xs py-3 rounded-xl transition">
+                    <i class="fa-solid fa-phone mr-1"></i> Gọi Nhanh 0879.30.10.30
+                </a>
+                <button onclick="closeSuccessModal()" class="flex-1 bg-gray-100 hover:bg-gray-200 text-gray-800 font-bold text-xs py-3 rounded-xl transition">
+                    Hoàn Tất
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- JAVASCRIPT XỬ LÝ TƯƠNG TÁC -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // 1. Mobile Menu & Search Toggle
+            const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+            const mobileNavMenu = document.getElementById('mobileNavMenu');
+            const searchToggleBtn = document.getElementById('searchToggleBtn');
+            const searchBarBox = document.getElementById('searchBarBox');
+
+            if (mobileMenuBtn) {
+                mobileMenuBtn.addEventListener('click', () => {
+                    mobileNavMenu.classList.toggle('hidden');
+                });
+            }
+
+            if (searchToggleBtn) {
+                searchToggleBtn.addEventListener('click', () => {
+                    searchBarBox.classList.toggle('hidden');
+                    if (!searchBarBox.classList.contains('hidden')) {
+                        document.getElementById('quickSearchInput').focus();
+                    }
+                });
+            }
+
+            // 2. Hero Banner Auto Slider (4 giây / slide, dừng khi hover)
+            const heroSlider = document.getElementById('heroSlider');
+            const slidesTrack = document.getElementById('slidesTrack');
+            const prevSlideBtn = document.getElementById('prevSlideBtn');
+            const nextSlideBtn = document.getElementById('nextSlideBtn');
+            const dotBtns = document.querySelectorAll('.dot-btn');
+            const totalSlides = dotBtns.length;
+            let currentSlide = 0;
+            let autoSlideInterval;
+
+            function updateSlider(index) {
+                currentSlide = (index + totalSlides) % totalSlides;
+                slidesTrack.style.transform = `translateX(-${currentSlide * 100}%)`;
+
+                dotBtns.forEach((dot, i) => {
+                    if (i === currentSlide) {
+                        dot.classList.remove('w-2', 'bg-white/50');
+                        dot.classList.add('w-6', 'bg-white');
+                    } else {
+                        dot.classList.remove('w-6', 'bg-white');
+                        dot.classList.add('w-2', 'bg-white/50');
+                    }
+                });
+            }
+
+            function startAutoSlide() {
+                stopAutoSlide();
+                autoSlideInterval = setInterval(() => {
+                    updateSlider(currentSlide + 1);
+                }, 4000);
+            }
+
+            function stopAutoSlide() {
+                if (autoSlideInterval) clearInterval(autoSlideInterval);
+            }
+
+            prevSlideBtn.addEventListener('click', () => {
+                updateSlider(currentSlide - 1);
+                startAutoSlide();
+            });
+
+            nextSlideBtn.addEventListener('click', () => {
+                updateSlider(currentSlide + 1);
+                startAutoSlide();
+            });
+
+            dotBtns.forEach(btn => {
+                btn.addEventListener('click', () => {
+                    const idx = parseInt(btn.getAttribute('data-index'), 10);
+                    updateSlider(idx);
+                    startAutoSlide();
+                });
+            });
+
+            // Pause on hover
+            heroSlider.addEventListener('mouseenter', stopAutoSlide);
+            heroSlider.addEventListener('mouseleave', startAutoSlide);
+
+            // Touch Swipe Support for Mobile Slider
+            let touchStartX = 0;
+            heroSlider.addEventListener('touchstart', (e) => {
+                touchStartX = e.changedTouches[0].screenX;
+                stopAutoSlide();
+            }, { passive: true });
+
+            heroSlider.addEventListener('touchend', (e) => {
+                const touchEndX = e.changedTouches[0].screenX;
+                if (touchStartX - touchEndX > 45) updateSlider(currentSlide + 1);
+                if (touchEndX - touchStartX > 45) updateSlider(currentSlide - 1);
+                startAutoSlide();
+            }, { passive: true });
+
+            startAutoSlide();
+
+            // 3. FAQ Accordion
+            const faqBtns = document.querySelectorAll('.faq-btn');
+            faqBtns.forEach(btn => {
+                btn.addEventListener('click', () => {
+                    const item = btn.closest('.faq-item');
+                    const content = item.querySelector('.faq-content');
+                    const icon = item.querySelector('.fa-chevron-down');
+                    const isOpen = !content.classList.contains('hidden');
+
+                    // Close others
+                    document.querySelectorAll('.faq-content').forEach(c => c.classList.add('hidden'));
+                    document.querySelectorAll('.faq-btn .fa-chevron-down').forEach(ic => ic.classList.remove('rotate-180', 'text-[#1b4f8c]'));
+
+                    if (!isOpen) {
+                        content.classList.remove('hidden');
+                        icon.classList.add('rotate-180', 'text-[#1b4f8c]');
+                    }
+                });
+            });
+
+            // 4. Form Rút Ví: Tự động định dạng số tiền & Tính thực nhận
+            const withdrawAmountInput = document.getElementById('withdrawAmount');
+            const estimatedReceiveText = document.getElementById('estimatedReceiveText');
+            const withdrawForm = document.getElementById('withdrawForm');
+            const formErrorAlert = document.getElementById('formErrorAlert');
+            const formErrorMsg = document.getElementById('formErrorMsg');
+
+            window.formatCurrency = function(num) {
+                return num.toString().replace(/\B(?=(\d{3})+(?!\d))/g, ",");
+            };
+
+            window.updateEstimatedReceive = function(rawNumber) {
+                if (!rawNumber || rawNumber <= 0) {
+                    estimatedReceiveText.textContent = '0 đ';
+                    return 0;
+                }
+                // Phí tạm tính 2.5% (tức khách thực nhận 97.5%)
+                const netAmount = Math.round(rawNumber * 0.975);
+                estimatedReceiveText.textContent = formatCurrency(netAmount) + ' đ';
+                return netAmount;
+            };
+
+            window.setQuickAmount = function(amount) {
+                withdrawAmountInput.value = formatCurrency(amount);
+                updateEstimatedReceive(amount);
+            };
+
+            withdrawAmountInput.addEventListener('input', (e) => {
+                const digits = e.target.value.replace(/\D/g, '');
+                if (!digits) {
+                    e.target.value = '';
+                    updateEstimatedReceive(0);
+                    return;
+                }
+                const numVal = parseInt(digits, 10);
+                e.target.value = formatCurrency(numVal);
+                updateEstimatedReceive(numVal);
+            });
+
+            // Form Submit Validation & Modal Summary
+            withdrawForm.addEventListener('submit', (e) => {
+                e.preventDefault();
+                formErrorAlert.classList.add('hidden');
+
+                const fullName = document.getElementById('fullName').value.trim();
+                const phoneZalo = document.getElementById('phoneZalo').value.trim();
+                const walletName = document.getElementById('walletName').value;
+                const rawAmountStr = withdrawAmountInput.value.replace(/\D/g, '');
+                const amountNum = parseInt(rawAmountStr, 10) || 0;
+
+                if (!fullName) {
+                    showFormError('Vui lòng nhập họ và tên của bạn.');
+                    return;
+                }
+                if (!phoneZalo || phoneZalo.length < 9) {
+                    showFormError('Vui lòng nhập số điện thoại / Zalo hợp lệ.');
+                    return;
+                }
+                if (!walletName) {
+                    showFormError('Vui lòng chọn tên ví trả sau muốn rút.');
+                    return;
+                }
+                if (amountNum < 100000) {
+                    showFormError('Số tiền muốn rút tối thiểu là 100,000 VNĐ.');
+                    return;
+                }
+
+                const netReceive = updateEstimatedReceive(amountNum);
+
+                // Populate Summary Modal
+                document.getElementById('summaryName').textContent = fullName;
+                document.getElementById('summaryPhone').textContent = phoneZalo;
+                document.getElementById('summaryWallet').textContent = walletName;
+                document.getElementById('summaryAmount').textContent = formatCurrency(amountNum) + ' VNĐ';
+                document.getElementById('summaryReceive').textContent = formatCurrency(netReceive) + ' VNĐ';
+
+                document.getElementById('successModal').classList.remove('hidden');
+                withdrawForm.reset();
+                updateEstimatedReceive(0);
+            });
+
+            function showFormError(msg) {
+                formErrorMsg.textContent = msg;
+                formErrorAlert.classList.remove('hidden');
+            }
+        });
+
+        // Helper: Select Wallet from Banner Badge and Scroll to Form
+        function selectWalletAndScroll(walletValue) {
+            const walletSelect = document.getElementById('walletName');
+            const formSection = document.getElementById('dang-ky-rut-vi');
+            if (walletSelect) {
+                walletSelect.value = walletValue;
+            }
+            if (formSection) {
+                formSection.scrollIntoView({ behavior: 'smooth' });
+            }
+        }
+
+        // Modal Controls
+        function openFeeModal() {
+            document.getElementById('feeModal').classList.remove('hidden');
+        }
+        function closeFeeModal() {
+            document.getElementById('feeModal').classList.add('hidden');
+        }
+        function closeSuccessModal() {
+            document.getElementById('successModal').classList.add('hidden');
+        }
+    </script>
+</body>
+</html>
